@@ -1,0 +1,46 @@
+.modal{
+    width: 40%;
+    border: 2px solid black;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+background: white;
+    transform: translate(-50%, -50%);
+   
+    padding: 30px;
+}
+
+.title{
+    margin-bottom: 20px;
+}
+
+.subtitle {
+    margin-bottom: 20px;
+}
+
+.dark-btn {
+    border: 1px solid white;
+    color: white;
+}
+
+.dark{
+    background-color: black;
+    color: white;
+    border: 2px solid white;
+}
+
+
+.close-btn {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  border: none;
+  background: transparent;
+  font-size: 30px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.dark .close-btn {
+  color: white;
+}

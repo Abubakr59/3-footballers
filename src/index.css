@@ -1,0 +1,39 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+.btn-box{
+    display: flex;
+    gap: 20px;
+}
+
+.btn{
+    padding: 20px 40px;
+    background-color: black;
+    color: white;
+}
+
+/* .open-btn{
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, 50%);
+} */
+.buttons{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    gap: 40px;
+}
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("https://t4.ftcdn.net/jpg/03/05/77/51/360_F_305775190_pfhJSdSpTjYG1cERgWb4wLLrQQPco1fU.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
